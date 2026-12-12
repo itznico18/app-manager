@@ -1,0 +1,9 @@
+id = "app-manager"
+name = "App Manager"
+icon = "app-window"
+size = "wide"
+page_size = [560, 700]
+run = ["python", "main.py"]
+mode = "live"
+description = "Find installed Windows apps and start their uninstallers."
+version = "0.1.9"
